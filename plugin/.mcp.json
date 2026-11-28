@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "delegiert": {
+      "type": "http",
+      "url": "https://delegiert.werkstatt-76.de/mcp"
+    }
+  }
+}

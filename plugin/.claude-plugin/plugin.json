@@ -1,0 +1,21 @@
+{
+  "name": "delegiert",
+  "displayName": "Delegiert",
+  "version": "1.0.0",
+  "description": "Prepare German official paperwork: which office handles a procedure for an address, what it publishes, and handwritten-style draft values for supported forms. You submit everything yourself.",
+  "author": {
+    "name": "Werkstatt 76",
+    "email": "hallo@werkstatt-76.de",
+    "url": "https://werkstatt-76.de"
+  },
+  "homepage": "https://delegiert.werkstatt-76.de/en",
+  "repository": "https://github.com/Werkstatt-76/Delegiert",
+  "keywords": [
+    "germany",
+    "anmeldung",
+    "bureaucracy",
+    "forms",
+    "mcp"
+  ],
+  "license": "PolyForm-Noncommercial-1.0.0"
+}

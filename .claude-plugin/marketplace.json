@@ -1,0 +1,15 @@
+{
+  "name": "werkstatt-76",
+  "description": "Werkstatt 76 plugins: Delegiert, preparation help for German official paperwork.",
+  "owner": {
+    "name": "Werkstatt 76",
+    "email": "hallo@werkstatt-76.de"
+  },
+  "plugins": [
+    {
+      "name": "delegiert",
+      "source": "./plugin",
+      "description": "Prepare German official paperwork with the Delegiert MCP server and skill. You submit everything yourself."
+    }
+  ]
+}
