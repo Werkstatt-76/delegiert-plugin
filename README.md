@@ -12,9 +12,15 @@ Website and set-up guide: https://delegiert.werkstatt-76.de (English: `/en`).
 ## Install in Claude Code
 
 ```
-/plugin marketplace add Werkstatt-76/Delegiert
+/plugin marketplace add Werkstatt-76/delegiert-plugin
 /plugin install delegiert@werkstatt-76
 ```
+
+## How it is built, privacy and support
+
+- How Delegiert is built: https://delegiert.werkstatt-76.de/system
+- Privacy: https://delegiert.werkstatt-76.de/legal/datenschutz (the tools store nothing you type)
+- Support: hallo@werkstatt-76.de
 
 ## Licence
 

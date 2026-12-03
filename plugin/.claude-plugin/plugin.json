@@ -9,7 +9,7 @@
     "url": "https://werkstatt-76.de"
   },
   "homepage": "https://delegiert.werkstatt-76.de/en",
-  "repository": "https://github.com/Werkstatt-76/Delegiert",
+  "repository": "https://github.com/Werkstatt-76/delegiert-plugin",
   "keywords": [
     "germany",
     "anmeldung",
@@ -17,5 +17,7 @@
     "forms",
     "mcp"
   ],
-  "license": "PolyForm-Noncommercial-1.0.0"
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "icon": ".claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://delegiert.werkstatt-76.de/legal/datenschutz"
 }
